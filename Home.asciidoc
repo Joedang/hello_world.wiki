@@ -24,6 +24,15 @@ This isn't just a lone hrule; it's also an h2 heading.
 ------------------------------------------------------
 image::https://i.imgur.com/4cX3ueP.jpg[Here's an image.]
 
+=== Weird asterisk block thing
+
+.name of the block
+*******************************************
+Here's a bunch of text about some random
+bullshit.
+Lorem ipsum dolor sit amet.
+*******************************************
+
 This is an h3 heading.
 ~~~~~~~~~~~~~~~~~~~~~~~
 The length of these underlined headings needs to be as long as the heading name +/- 1.
@@ -148,3 +157,7 @@ Olaf's desk was a mess.
 All of the werewolves`' desks were a mess.
 
 Olaf had been with the company since the `'60s.
+
+[#primitives-nulls]
+== Primitive types and null values
+
