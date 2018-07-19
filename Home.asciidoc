@@ -1,0 +1,142 @@
+= My Document's Title https://github.com[with a link in it] and a picture
+Doc Writer <doc.writer@asciidoctor.org>
+v1.0, 2018-04-11
+:toc:
+:numbered:
+:imagesdir: assets/images
+:homepage: https://asciidoctor.org
+
+Welcome to the hello_world wiki!
+Here's some sample asciidoc stuff.
+https://joedang.github.io[Link to my website.]
+
+One thing I don't like about AsciiDoc is how it conflates titles and h1 headings.
+The title of a document is given by an h1 heading on the first line. 
+This isn't a deal-breaker, but I don't like it. 
+If, for example, I wanted to render an AsciiDoc file into LaTeX, this could be unacceptable.
+When using a ToC with the +:numbered:+ option, it numbers off of the h2 headings, leaving the h1 headings un-numbered.
+
+
+= Attempted h1 heading
+Blank newline since the last line.
+
+= Another h1 Heading
+Two spaces at the end of this line.  
+
+* item
+* item
+* item
+*item?
+
+- item?
+- item?
+-item?
+
+* item?
+
+. number 1
+. number 2
+.number 3?
+
+. number 1?
+
+*bold text* _italic text_? +verbatim *text*?+
+
+== heading 2
+some text
+----
+block quote
+----
+some text
+
+asdasdf
+There's a comment below me.
+[%comment?]
+
+=== heading 2
+
+==== heading 3?
+
+== Stuff copied from http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/[the Asciidoctor syntax page]
+Paragraphs don't require any special markup in AsciiDoc.
+A paragraph is just one or more lines of consecutive text.
+
+To begin a new paragraph, separate it by at least one blank line.
+Newlines within a paragraph are not displayed.
+
+Rubies are red, +
+Topazes are blue.
+
+[%hardbreaks]
+Ruby is red.
+Java is black.
+
+A normal paragraph.
+
+ A paragraph offset by at least one space becomes a literal paragraph.
+ All lines in a literal paragraph must be adjacent.
+
+ A literal paragraph is displayed as preformatted text.
+ The text is shown in a fixed-width font.
+ Spaces and newlines,
+ like the ones in this sentence,
+ are preserved.
+
+Another normal paragraph.
+
+NOTE: An admonition paragraph draws the reader's attention to
+auxiliary information.
+Its purpose is determined by the label
+at the beginning of the paragraph.
+
+Here are the other built-in admonition types:
+
+TIP: Pro tip...
+
+IMPORTANT: Don't forget...
+
+WARNING: Watch out for...
+
+CAUTION: Ensure that...
+
+[.lead]
+This text will be styled as a lead paragraph (i.e., larger font).
+
+*bold phrase* & **char**acter**s**
+
+_italic phrase_ & __char__acter__s__
+
+*_bold italic phrase_* & **__char__**acter**__s__**
+
+`monospace phrase` & ``char``acter``s``
+
+`*monospace bold phrase*` & ``**char**``acter``**s**``
+
+`_monospace italic phrase_` & ``__char__``acter``__s__``
+
+`*_monospace bold italic phrase_*` &
+``**__char__**``acter``**__s__**``
+
+Werewolves are allergic to #cassia cinnamon#.
+
+Did the werewolves read the [.small]#small print#?
+
+Where did all the [.underline]#cores# run off to?
+
+We need [.line-through]#ten# make that twenty VMs.
+
+[.big]##O##nce upon an infinite loop.
+
+^super^script phrase
+
+~sub~script phrase
+
+"`double curved quotes`"
+
+'`single curved quotes`'
+
+Olaf's desk was a mess.
+
+All of the werewolves`' desks were a mess.
+
+Olaf had been with the company since the `'60s.
