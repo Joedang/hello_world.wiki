@@ -20,6 +20,14 @@ When using a ToC with the +:numbered:+ option, it numbers off of the h2 headings
 = Attempted h1 heading
 Blank newline since the last line.
 
+This isn't just a lone hrule; it's also an h2 heading.
+------------------------------------------------------
+image::https://i.imgur.com/4cX3ueP.jpg[Here's an image.]
+
+This is an h3 heading.
+~~~~~~~~~~~~~~~~~~~~~~~
+The length of these underlined headings needs to be as long as the heading name +/- 1.
+
 = Another h1 Heading
 Two spaces at the end of this line.  
 
