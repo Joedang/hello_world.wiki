@@ -10,6 +10,8 @@ Welcome to the hello_world wiki!
 Here's some sample asciidoc stuff.
 https://joedang.github.io[Link to my website.]
 
+I'm going to try escaping a plus-sign: \+
+
 subDir/ex.asciidoc[This should be a link to the nested document.]
 
 One thing I don't like about AsciiDoc is how it conflates titles and h1 headings.

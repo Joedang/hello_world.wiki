@@ -12,6 +12,7 @@ AsciiDoc is a very similar tool to Markdown. They're both "low-entropy" lightwei
 - You can express more stuff in the syntax. (There's a lot of nice little things I could list here, so I'm just lumping them into one pro.)
 	- The +NOTE:+ and +WARNING:+ convention could be _very_ useful for SOPs. 
 	- You can have comments that aren't rendered.
+	- 
 - When converting from Markdwon to AsciiDoc, Pandoc uses the crazy underline syntax for section headings. (This is unacceptable. --Joe)
 We may be able to find an option in Pandoc to use the sane equal-sign headings instead.
 
@@ -25,6 +26,7 @@ We may be able to find an option in Pandoc to use the sane equal-sign headings i
 == Quirks
 - You have to name files with the +.asciidoc+ extension. The +.adoc+ extension will not be seen by the wiki.
 - It conflates h1 headings with titles. (TBF, this really isn't a problem and just triggers Joe.)
+- It has redundant syntax. This could be a pro or a con, depending on your opinions. (It's a con. --Joe)
 
 == Comments
 - AsciiDoc contains the +include::+ syntax for inserting the contents of another AsciiDoc file, similar to the +\input+ command in LaTeX.
@@ -48,6 +50,7 @@ If you're reading this, you probably already know everything you need to about M
 == Pros
 
 == Cons
+- Wikis don't handle relative links correctly. This should link back to this document: Markup-Comparison.asciidoc[Markup-Comparison.asciidoc]. However, it tries to link to +github.com/Markup-Comparison.asciidoc+. Confusingly, READMEs are able to handle relative links correctly.
 
 == Quirks
 - Nesting files in subdirectories will not make the directory visible. However, the file will still be visible, and a +_Footer+ (and presumably +_Sidebar+) file will still be applied to the file.
