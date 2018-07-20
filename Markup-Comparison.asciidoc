@@ -1,4 +1,6 @@
 = Comparison of AsciiDoc and Markdown for GitHub Wikis
+:toc:
+:numbered:
 :author: Joe Shields
 :date: 2018-07-19
 
@@ -17,7 +19,7 @@ We may be able to find an option in Pandoc to use the sane equal-sign headings i
 - The syntax is heavier than Markdown. (Though that isn't saying much.)
 - New pages created through the website down default to AsciiDoc.
 - Most of the GUI buttons on the website don't currently don't do anything in an AsciiDoc file.
-- It has a syntax for creating headings by spamming dashes, tildes, or carrots (others?) on the next line.+
+- It has a syntax for creating headings by spamming dashes, tildes, or carrots (others?) on the next line.
 (It also has a sane way using equal-signs.)
 
 == Quirks
