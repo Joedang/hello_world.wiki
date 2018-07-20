@@ -32,6 +32,8 @@ AsciiDoc is a very similar tool to Markdown. They're both "low-entropy" lightwei
 = GH Wikis
 == Quirks
 - Nesting files in subdirectories will not make the directory visible. However, the file will still be visible, and a +_Footer+ (and presumably +_Sidebar+) file will still be applied to the file.
+- If you create two files, say +ex.asciidoc+ and +ex.md+, they both show up in the page list as simply +ex+. Both links in the page list seem to point to whichever comes first alphabetically.
+- You can only search wiki page titles if there's more than a certain number of pages. (This is irrelevant to the EPL, since we already have enough pages for the search to be present.)
 
 == Pros
 
