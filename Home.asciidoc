@@ -10,6 +10,8 @@ Welcome to the hello_world wiki!
 Here's some sample asciidoc stuff.
 https://joedang.github.io[Link to my website.]
 
+subDir/ex.asciidoc[This should be a link to the nested document.]
+
 One thing I don't like about AsciiDoc is how it conflates titles and h1 headings.
 The title of a document is given by an h1 heading on the first line. 
 This isn't a deal-breaker, but I don't like it. 
