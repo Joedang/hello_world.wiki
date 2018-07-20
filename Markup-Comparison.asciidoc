@@ -1,0 +1,39 @@
+= Comparison of AsciiDoc and Markdown for GitHub Wikis
+:author: Joe Shields
+:date: 2018-07-19
+
+AsciiDoc is a very similar tool to Markdown. They're both "low-entropy" lightweight markup languages that started around the same time with the intent of creating web pages and documents with a more human-readable syntax. 
+
+= AsciiDoc
+== Quirks
+- You have to name files with the +.asciidoc+ extension. The +.adoc+ extension will not be seen by the wiki.
+- It conflates h1 headings with titles. (TBF, this really isn't a problem and just triggers Joe.)
+
+== Pros
+- You can specify a ToC in the document and it will be visible on GH.
+- You can express more stuff in the syntax.
+	- The +NOTE:+ and +WARNING:+ convention could be _very_ useful for SOPs. 
+
+== Cons
+- The syntax is heavier than Markdown. (Though that isn't saying much.)
+- New pages created through the website down default to AsciiDoc.
+- Most of the GUI buttons on the website don't currently don't do anything in an AsciiDoc file.
+
+= Markdown
+== Quirks
+
+== Pros
+- It's a very popular syntax.
+
+== Cons
+- There are many competing flavors, so people may try to use syntax that GH wikis don't recognize.
+- You can't create an automatic ToC from within the document.
+
+= GH Wikis
+== Quirks
+- Nesting files in subdirectories will not make the directory visible. However, the file will still be visible, and a +_Footer+ (and presumably +_Sidebar+) file will still be applied to the file.
+
+== Pros
+
+== Cons
+
