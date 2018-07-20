@@ -2,6 +2,8 @@
 PSAS Launch Vehicle 3 (LV3) 🚀
 -----------------------------
 
+link:/Home[Here's a link to the Home file.]
+
 This is the repo for the LV3 airframe. This holds everything you need to
 know about making a rocket out of carbon fiber. This includes CAD files,
 design and prototyping logs, simulation and testing data, most of all
