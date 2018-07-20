@@ -7,8 +7,9 @@ AsciiDoc is a very similar tool to Markdown. They're both "low-entropy" lightwei
 = AsciiDoc
 == Pros
 - You can specify a ToC in the document and it will be visible on GH.
-- You can express more stuff in the syntax.
+- You can express more stuff in the syntax. (There's a lot of nice little things I could list here, so I'm just lumping them into one pro.)
 	- The +NOTE:+ and +WARNING:+ convention could be _very_ useful for SOPs. 
+	- You can have comments that aren't rendered.
 - When converting from Markdwon to AsciiDoc, Pandoc uses the crazy underline syntax for section headings. (This is unacceptable. --Joe)
 We may be able to find an option in Pandoc to use the sane equal-sign headings instead.
 
@@ -16,6 +17,8 @@ We may be able to find an option in Pandoc to use the sane equal-sign headings i
 - The syntax is heavier than Markdown. (Though that isn't saying much.)
 - New pages created through the website down default to AsciiDoc.
 - Most of the GUI buttons on the website don't currently don't do anything in an AsciiDoc file.
+- It has a syntax for creating headings by spamming dashes, tildes, or carrots (others?) on the next line.+
+(It also has a sane way using equal-signs.)
 
 == Quirks
 - You have to name files with the +.asciidoc+ extension. The +.adoc+ extension will not be seen by the wiki.
@@ -26,12 +29,14 @@ We may be able to find an option in Pandoc to use the sane equal-sign headings i
 I doubt this would be good in a wiki, since the included file would still be visible.
 
 = Markdown
+If you're reading this, you probably already know everything you need to about Markdown.
+
 == Pros
 - It's a very popular syntax.
 
 == Cons
 - There are many competing flavors, so people may try to use syntax that GH wikis don't recognize.
-- You can't create an automatic ToC from within the document.
+- You can't create an automatic ToC from within the document. This is true with Kramdown, the renderer that GH uses, but other renderers support options within the document.
 
 == Quirks
 
