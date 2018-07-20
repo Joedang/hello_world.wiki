@@ -5,23 +5,27 @@
 AsciiDoc is a very similar tool to Markdown. They're both "low-entropy" lightweight markup languages that started around the same time with the intent of creating web pages and documents with a more human-readable syntax. 
 
 = AsciiDoc
-== Quirks
-- You have to name files with the +.asciidoc+ extension. The +.adoc+ extension will not be seen by the wiki.
-- It conflates h1 headings with titles. (TBF, this really isn't a problem and just triggers Joe.)
-
 == Pros
 - You can specify a ToC in the document and it will be visible on GH.
 - You can express more stuff in the syntax.
 	- The +NOTE:+ and +WARNING:+ convention could be _very_ useful for SOPs. 
+- When converting from Markdwon to AsciiDoc, Pandoc uses the crazy underline syntax for section headings. (This is unacceptable. --Joe)
+We may be able to find an option in Pandoc to use the sane equal-sign headings instead.
 
 == Cons
 - The syntax is heavier than Markdown. (Though that isn't saying much.)
 - New pages created through the website down default to AsciiDoc.
 - Most of the GUI buttons on the website don't currently don't do anything in an AsciiDoc file.
 
-= Markdown
 == Quirks
+- You have to name files with the +.asciidoc+ extension. The +.adoc+ extension will not be seen by the wiki.
+- It conflates h1 headings with titles. (TBF, this really isn't a problem and just triggers Joe.)
 
+== Comments
+- AsciiDoc contains the +include::+ syntax for inserting the contents of another AsciiDoc file, similar to the +\input+ command in LaTeX.
+I doubt this would be good in a wiki, since the included file would still be visible.
+
+= Markdown
 == Pros
 - It's a very popular syntax.
 
@@ -29,13 +33,18 @@ AsciiDoc is a very similar tool to Markdown. They're both "low-entropy" lightwei
 - There are many competing flavors, so people may try to use syntax that GH wikis don't recognize.
 - You can't create an automatic ToC from within the document.
 
+== Quirks
+
+== Comments
+
 = GH Wikis
+== Pros
+
+== Cons
+
 == Quirks
 - Nesting files in subdirectories will not make the directory visible. However, the file will still be visible, and a +_Footer+ (and presumably +_Sidebar+) file will still be applied to the file.
 - If you create two files, say +ex.asciidoc+ and +ex.md+, they both show up in the page list as simply +ex+. Both links in the page list seem to point to whichever comes first alphabetically.
 - You can only search wiki page titles if there's more than a certain number of pages. (This is irrelevant to the EPL, since we already have enough pages for the search to be present.)
 
-== Pros
-
-== Cons
-
+== Comments
